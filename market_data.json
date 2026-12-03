@@ -3195,6 +3195,14 @@
     {
       "date": "2026-12-01",
       "net_flow": 13.0
+    },
+    {
+      "date": "2026-12-02",
+      "net_flow": 75.02
+    },
+    {
+      "date": "2026-12-03",
+      "net_flow": 12.12
     }
   ],
   "turnover": [
@@ -3597,6 +3605,10 @@
     {
       "date": "2026-12-02",
       "turnover": 883.5
+    },
+    {
+      "date": "2026-12-03",
+      "turnover": 1593.58
     }
   ],
   "short_ratio": [
@@ -4199,7 +4211,13 @@
       "short_ratio": 24.444,
       "prev_short_ratio": 20.142,
       "short_amount": 215.96
+    },
+    {
+      "date": "2026-12-03",
+      "short_ratio": 21.197,
+      "prev_short_ratio": 23.627,
+      "short_amount": 337.8
     }
   ],
-  "last_updated": "2026-12-02 15:09:05"
+  "last_updated": "2026-12-03 19:55:46"
 }
