@@ -3231,6 +3231,10 @@
     {
       "date": "2026-12-14",
       "net_flow": 50.69
+    },
+    {
+      "date": "2026-12-15",
+      "net_flow": 102.77
     }
   ],
   "turnover": [
@@ -3664,7 +3668,7 @@
     },
     {
       "date": "2026-12-15",
-      "turnover": 709.66
+      "turnover": 1530.56
     }
   ],
   "short_ratio": [
@@ -4312,10 +4316,10 @@
     },
     {
       "date": "2026-12-15",
-      "short_ratio": 22.859,
+      "short_ratio": 22.158,
       "prev_short_ratio": 23.063,
-      "short_amount": 162.22
+      "short_amount": 339.15
     }
   ],
-  "last_updated": "2026-12-15 14:55:37"
+  "last_updated": "2026-12-16 12:29:35"
 }
